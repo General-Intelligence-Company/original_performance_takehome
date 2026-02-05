@@ -151,6 +151,14 @@ Before executing database queries or operations:
 | Read existing content first | Overwrite without reading |
 | Merge content if duplicates exist | Keep duplicate files |
 
+## Avoiding Duplicate Documentation
+
+Before adding new sections to claude.md:
+1. Read the entire current file: `git show origin/main:claude.md`
+2. Search for similar content: `git show origin/main:claude.md | grep -i 'keyword'`
+3. If similar content exists, enhance it rather than duplicating
+4. Check recent commits for pending similar changes: `git log --oneline -10 origin/main`
+
 ## Repository Exploration Checklist
 
 Before starting any task, explore the repository to understand its current state:
